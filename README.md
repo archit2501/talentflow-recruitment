@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![TalentFlow Logo](https://via.placeholder.com/200x60/6366F1/FFFFFF?text=TalentFlow)
+![TalentFlow Login](screenshots/login-page.png)
 
 **Smart Recruitment That Reduces Time-to-Hire by 50%**
 
@@ -61,8 +61,6 @@ TalentFlow is an **AI-powered recruitment platform** that automates screening, r
 ### AI Resume Parsing
 Automatically extract skills, experience, and education from resumes using GPT-4.
 
-![Resume Parsing](https://via.placeholder.com/800x400/F3F4F6/000000?text=AI+Resume+Parsing+Demo)
-
 **Capabilities**:
 - Multi-format support (PDF, DOCX, TXT)
 - Skill extraction and normalization
@@ -74,8 +72,6 @@ Automatically extract skills, experience, and education from resumes using GPT-4
 
 ### Smart Job Matching
 Match candidates to jobs using semantic similarity and skill scoring.
-
-![Job Matching](https://via.placeholder.com/800x400/F3F4F6/000000?text=Smart+Job+Matching)
 
 **Algorithm**:
 - Sentence-transformer embeddings for semantic matching
@@ -89,8 +85,6 @@ Match candidates to jobs using semantic similarity and skill scoring.
 ### Diversity & Inclusion Analytics
 Track DEI metrics and detect potential bias in your hiring process.
 
-![DEI Dashboard](https://via.placeholder.com/800x400/F3F4F6/000000?text=Diversity+Analytics)
-
 **Metrics Tracked**:
 - Gender distribution by stage
 - Underrepresented group representation
@@ -103,8 +97,6 @@ Track DEI metrics and detect potential bias in your hiring process.
 ### Pipeline Analytics
 Visualize your entire recruitment funnel with actionable insights.
 
-![Pipeline Dashboard](https://via.placeholder.com/800x400/F3F4F6/000000?text=Pipeline+Analytics)
-
 **Insights**:
 - Stage conversion rates
 - Average time per stage
@@ -116,8 +108,6 @@ Visualize your entire recruitment funnel with actionable insights.
 
 ### Interview Scheduling
 Automated scheduling with calendar integration and candidate self-booking.
-
-![Scheduling](https://via.placeholder.com/800x400/F3F4F6/000000?text=Interview+Scheduling)
 
 **Features**:
 - Google/Outlook calendar sync
